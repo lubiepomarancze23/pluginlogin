@@ -1,0 +1,19 @@
+name: DualAuth
+version: 1.0.0
+main: pl.dualauth.AuthPlugin
+api-version: '1.21.4'
+commands:
+  register:
+    description: Rejestracja (non-premium)
+  login:
+    description: Logowanie (non-premium)
+  changepassword:
+    description: Zmiana hasla
+  premium:
+    description: Przelacza konto na premium
+  authadmin:
+    description: "/authadmin unregister <nick>"
+    permission: dualauth.admin
+permissions:
+  dualauth.admin:
+    default: op

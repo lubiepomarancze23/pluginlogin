@@ -1,0 +1,11 @@
+# true  = nick istniejacy w Mojang (i bez hasla na serwerze) MUSI byc premium
+# false = premium tylko dla graczy, ktorzy wpisali /premium <haslo>
+auto-premium: true
+# Te nicki ZAWSZE wymagaja konta premium (wpisz tu administracje).
+# Opy z kontem premium sa chronione automatycznie.
+protected-nicks: []
+#protected-nicks:
+#  - TwojNick
+login-timeout-seconds: 60
+max-attempts: 5
+min-password-length: 6
